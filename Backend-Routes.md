@@ -27,7 +27,6 @@ This web app uses the following API routes to dynamically update the page to cre
 * DELETE /appointments/:appointmentId
 
 # Reviews Routes
-* POST /reviews
 * PUT /reviews/:reviewId
 * DELETE /reviews/:reviewId
 * GET /reviews/:reviewId
@@ -52,3 +51,12 @@ This web app uses the following API routes to dynamically update the page to cre
 * POST /images/:imageId
 * PUT /images/:imageId
 * DELETE /images/:imageId
+
+* Company Routes
+* GET /companies
+* GET /companies/:companyId
+* POST /companies
+* PUT /companies/:companyId
+* DELETE /companies/:companyId
+* GET /companies/:companyId/reviews
+* POST /companies/:companyId/reviews
