@@ -45,14 +45,14 @@ This web app uses the following API routes to dynamically update the page to cre
 * PUT /staff/:staffId
 * DELETE /staff/:staffId
 
-* Images Routes
+# Images Routes
 * GET /images
 * GET /images/:imageId
 * POST /images/:imageId
 * PUT /images/:imageId
 * DELETE /images/:imageId
 
-* Company Routes
+# Company Routes
 * GET /companies
 * GET /companies/:companyId
 * POST /companies
