@@ -38,12 +38,13 @@ This web app uses the following API routes to dynamically update the page to cre
 * PUT /blogpost/:blogpostId
 * DELETE /blogpost
 
-# Staff Routes
-* GET /staff
-* GET /staff/:staffId
-* POST /staff
-* PUT /staff/:staffId
-* DELETE /staff/:staffId
+# Employee Routes
+* GET /employees
+* GET /employees/:employeeId
+* GET /:employeeId/appointments
+* POST /employees
+* PUT /employees/:employeeId
+* DELETE /employees/:employeeId
 
 # Images Routes
 * GET /images
