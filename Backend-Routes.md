@@ -9,6 +9,7 @@ This web app uses the following API routes to dynamically update the page to cre
 * GET /users
 * GET /users/:userId
 * GET /users/:userId/reviews
+* GET /users/:userId/appointments
 
 # Services Routes
 * GET /services
@@ -20,23 +21,21 @@ This web app uses the following API routes to dynamically update the page to cre
 # Appointments Routes
 * GET /appointments
 * GET /appointments/:appointmentId
-* GET /appointments/:userId
-* GET /appointments/:staffId
 * POST /appointments
 * PUT /appointments/:appointmentId
 * DELETE /appointments/:appointmentId
 
 # Reviews Routes
+* GET /reviews/:reviewId
 * PUT /reviews/:reviewId
 * DELETE /reviews/:reviewId
-* GET /reviews/:reviewId
 
 # BlogPosts Routes
 * GET /blogposts
 * GET /blogpost/:blogpostId
 * POST /blogpost
 * PUT /blogpost/:blogpostId
-* DELETE /blogpost
+* DELETE /blogpost/:blogpostId
 
 # Employee Routes
 * GET /employees
@@ -49,7 +48,7 @@ This web app uses the following API routes to dynamically update the page to cre
 # Images Routes
 * GET /images
 * GET /images/:imageId
-* POST /images/:imageId
+* POST /images
 * PUT /images/:imageId
 * DELETE /images/:imageId
 
